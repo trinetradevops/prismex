@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:prismex/splash.dart';
 import 'package:provider/provider.dart';
 import 'views/reels_page.dart';
 import 'controllers/reels_controller.dart';
@@ -16,8 +17,13 @@ class MyApp extends StatelessWidget {
       providers: [ChangeNotifierProvider(create: (_) => ReelsController())],
       child: MaterialApp(
         title: 'PrismEx',
-        theme: ThemeData(primarySwatch: Colors.blue, useMaterial3: true),
-        home: const ReelsPage(),
+        debugShowCheckedModeBanner: false,
+        theme: ThemeData(
+          primarySwatch: Colors.orange,
+          useMaterial3: true,
+          fontFamily: 'Inter',
+        ),
+        home: const SplashScreen(),
       ),
     );
   }
